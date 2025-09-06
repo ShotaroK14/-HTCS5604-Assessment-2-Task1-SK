@@ -78,4 +78,4 @@ class TestisValidInputNumber(TestCase):
         self.assertEqual(result, True)
         result = isValidInputNumber("ten",100,100)
         self.assertEqual(result, False)
-        #Returns error, should return False
+        #Returns error, it should return False
